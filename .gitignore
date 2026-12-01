@@ -1,0 +1,46 @@
+# Environment
+.env
+.env.local
+.env.production
+
+# Flutter
+frontend/flutter_app/.dart_tool/
+frontend/flutter_app/build/
+frontend/flutter_app/.flutter-plugins
+frontend/flutter_app/.flutter-plugins-dependencies
+frontend/flutter_app/node_modules/
+
+# Android
+frontend/flutter_app/android/.gradle/
+frontend/flutter_app/android/build/
+frontend/flutter_app/android/local.properties
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Django runtime
+backend/django_api/media/
+backend/django_api/staticfiles/
+backend/django_api/celerybeat-schedule*
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Secrets
+*.key
+*.pem
+backend/django_api/firebase/serviceAccountKey.json
+frontend/flutter_app/android/app/google-services.json

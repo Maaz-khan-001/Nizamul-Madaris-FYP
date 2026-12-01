@@ -1,0 +1,96 @@
+import 'package:flutter/material.dart';
+
+import '../../../../shared/widgets/ui/ui.dart';
+
+class AuthRegistrationMessages {
+  const AuthRegistrationMessages._();
+
+  static const submittedForVerification =
+      '\u{62F}\u{631}\u{62E}\u{648}\u{627}\u{633}\u{62A} \u{62C}\u{645}\u{639} \u{6C1}\u{648} \u{6AF}\u{626}\u{6CC}\u{6D4} \u{627}\u{6CC} \u{645}\u{6CC}\u{644} \u{6A9}\u{6CC} \u{62A}\u{635}\u{62F}\u{6CC}\u{642} \u{6A9}\u{631}\u{6CC}\u{6BA}\u{6D4}';
+  static const changesSubmitted =
+      '\u{62A}\u{628}\u{62F}\u{6CC}\u{644}\u{6CC}\u{627}\u{6BA} \u{62C}\u{627}\u{626}\u{632}\u{6D2} \u{6A9}\u{6D2} \u{644}\u{6CC}\u{6D2} \u{62C}\u{645}\u{639} \u{6C1}\u{648} \u{6AF}\u{626}\u{6CC}\u{6BA}\u{6D4}';
+  static const draftSaved =
+      '\u{645}\u{633}\u{648}\u{62F}\u{6C1} \u{645}\u{62D}\u{641}\u{648}\u{638} \u{6C1}\u{648} \u{6AF}\u{6CC}\u{627}\u{6D4}';
+  static const fileTooLarge =
+      '\u{641}\u{627}\u{626}\u{644} 5 \u{627}\u{6CC}\u{645} \u{628}\u{6CC} \u{633}\u{6D2} \u{628}\u{691}\u{6CC} \u{6C1}\u{6D2}\u{6D4}';
+  static const fileUploadFailed =
+      '\u{641}\u{627}\u{626}\u{644} \u{627}\u{67E} \u{644}\u{648}\u{688} \u{646}\u{6C1}\u{6CC}\u{6BA} \u{6C1}\u{648} \u{633}\u{6A9}\u{6CC}\u{6D4}';
+  static const emailUnavailable =
+      '\u{627}\u{6CC} \u{645}\u{6CC}\u{644} \u{62F}\u{633}\u{62A}\u{6CC}\u{627}\u{628} \u{646}\u{6C1}\u{6CC}\u{6BA}\u{6D4} \u{62F}\u{648}\u{633}\u{631}\u{6CC} \u{627}\u{6CC} \u{645}\u{6CC}\u{644} \u{627}\u{633}\u{62A}\u{639}\u{645}\u{627}\u{644} \u{6A9}\u{631}\u{6CC}\u{6BA}\u{6D4}';
+  static const existingApplication =
+      '\u{62F}\u{631}\u{62E}\u{648}\u{627}\u{633}\u{62A} \u{67E}\u{6C1}\u{644}\u{6D2} \u{633}\u{6D2} \u{645}\u{648}\u{62C}\u{648}\u{62F} \u{6C1}\u{6D2}\u{6D4}';
+  static const rateLimited =
+      '\u{6A9}\u{686}\u{6BE} \u{62F}\u{6CC}\u{631} \u{628}\u{639}\u{62F} \u{62F}\u{648}\u{628}\u{627}\u{631}\u{6C1} \u{6A9}\u{648}\u{634}\u{634} \u{6A9}\u{631}\u{6CC}\u{6BA}\u{6D4}';
+  static const networkFailed =
+      '\u{631}\u{627}\u{628}\u{637}\u{6C1} \u{646}\u{6C1}\u{6CC}\u{6BA} \u{6C1}\u{648} \u{633}\u{6A9}\u{627}\u{6D4} \u{62F}\u{648}\u{628}\u{627}\u{631}\u{6C1} \u{6A9}\u{648}\u{634}\u{634} \u{6A9}\u{631}\u{6CC}\u{6BA}\u{6D4}';
+  static const passwordInvalid =
+      '\u{67E}\u{627}\u{633} \u{648}\u{631}\u{688} \u{6A9}\u{645} \u{627}\u{632} \u{6A9}\u{645} 8 \u{62D}\u{631}\u{648}\u{641} \u{6A9}\u{627} \u{6C1}\u{648}\u{6D4}';
+  static const passwordTooCommon =
+      'یہ پاس ورڈ بہت عام ہے۔ ایک مضبوط اور منفرد پاس ورڈ درج کریں۔';
+  static const passwordEntirelyNumeric =
+      'پاس ورڈ صرف ہندسوں پر مشتمل نہیں ہو سکتا۔';
+  static const passwordTooSimilar =
+      'پاس ورڈ آپ کے نام یا ای میل سے بہت ملتا جلتا ہے۔';
+  static const qualificationInvalid =
+      '\u{642}\u{627}\u{628}\u{644}\u{6CC}\u{62A} \u{6A9}\u{645} \u{627}\u{632} \u{6A9}\u{645} 10 \u{62D}\u{631}\u{648}\u{641} \u{6C1}\u{648}\u{6D4}';
+  static const documentInvalid =
+      '\u{62F}\u{633}\u{62A}\u{627}\u{648}\u{6CC}\u{632} \u{62F}\u{631}\u{633}\u{62A} \u{646}\u{6C1}\u{6CC}\u{6BA}\u{6D4} \u{62F}\u{648}\u{628}\u{627}\u{631}\u{6C1} \u{627}\u{67E} \u{644}\u{648}\u{688} \u{6A9}\u{631}\u{6CC}\u{6BA}\u{6D4}';
+  static const affiliationDocumentRequired =
+      'وفاق کا سرٹیفکیٹ ضروری ہے۔ براہ کرم فائل اپ لوڈ کریں۔';
+  static const boardRequired =
+      '\u{628}\u{631}\u{627}\u{6C1} \u{6A9}\u{631}\u{645} \u{627}\u{6CC}\u{6A9} \u{62A}\u{635}\u{62F}\u{6CC}\u{642} \u{634}\u{62F}\u{6C1} \u{628}\u{648}\u{631}\u{688} \u{6CC}\u{627} \u{648}\u{641}\u{627}\u{642} \u{645}\u{646}\u{62A}\u{62E}\u{628} \u{6A9}\u{631}\u{6CC}\u{6BA}\u{6D4}';
+  static const proofDocumentRequired =
+      '\u{642}\u{6CC}\u{627}\u{645} \u{6A9}\u{627} \u{62B}\u{628}\u{648}\u{62A} \u{62F}\u{631}\u{633}\u{62A} \u{6C1}\u{6D2}\u{6D4} \u{628}\u{631}\u{627}\u{6C1} \u{645}\u{62D}\u{631}\u{641}\u{648}\u{638} \u{627}\u{67E} \u{644}\u{648}\u{688} \u{6A9}\u{631}\u{6CC}\u{6BA}\u{6D4}';
+  static const subjectsInvalid =
+      '\u{645}\u{636}\u{627}\u{645}\u{6CC}\u{646} \u{62F}\u{631}\u{633}\u{62A} \u{646}\u{6C1}\u{6CC}\u{6BA}\u{6D4}';
+  static const maslakInvalid =
+      '\u{645}\u{633}\u{644}\u{6A9} \u{62F}\u{631}\u{633}\u{62A} \u{646}\u{6C1}\u{6CC}\u{6BA}\u{6D4}';
+  static const validationInvalid =
+      '\u{641}\u{627}\u{631}\u{645} \u{62F}\u{648}\u{628}\u{627}\u{631}\u{6C1} \u{686}\u{6CC}\u{6A9} \u{6A9}\u{631}\u{6CC}\u{6BA}\u{6D4}';
+  static const locationInvalid =
+      '\u{636}\u{644}\u{639} \u{62F}\u{631}\u{633}\u{62A} \u{645}\u{646}\u{62A}\u{62E}\u{628} \u{6A9}\u{631}\u{6CC}\u{6BA}\u{6D4}';
+  static const categoryInvalid =
+      '\u{645}\u{62F}\u{631}\u{633}\u{6C1} \u{6A9}\u{6CC} \u{642}\u{633}\u{645} \u{645}\u{646}\u{62A}\u{62E}\u{628} \u{6A9}\u{631}\u{6CC}\u{6BA}\u{6D4}';
+  static const emailVerified =
+      '\u{627}\u{6CC} \u{645}\u{6CC}\u{644} \u{6A9}\u{6CC} \u{62A}\u{635}\u{62F}\u{6CC}\u{642} \u{6C1}\u{648} \u{6AF}\u{626}\u{6CC}\u{6D4}';
+  static const resendVerificationSent =
+      '\u{627}\u{6AF}\u{631} \u{627}\u{6CC} \u{645}\u{6CC}\u{644} \u{62F}\u{631}\u{633}\u{62A} \u{6C1}\u{6D2} \u{62A}\u{648} \u{646}\u{6CC}\u{627} \u{644}\u{646}\u{6A9} \u{628}\u{6BE}\u{6CC}\u{62C} \u{62F}\u{6CC}\u{627} \u{6AF}\u{6CC}\u{627} \u{6C1}\u{6D2}\u{6D4}';
+  static const invalidVerificationLink =
+      '\u{62A}\u{635}\u{62F}\u{6CC}\u{642}\u{6CC} \u{644}\u{646}\u{6A9} \u{62F}\u{631}\u{633}\u{62A} \u{646}\u{6C1}\u{6CC}\u{6BA}\u{6D4}';
+  static const reviewGuidelinesTitle =
+      '\u{627}\u{6C1}\u{645} \u{6C1}\u{62F}\u{627}\u{6CC}\u{627}\u{62A}';
+  static const reviewGuidelineAccurate =
+      '\u{62A}\u{645}\u{627}\u{645} \u{645}\u{639}\u{644}\u{648}\u{645}\u{627}\u{62A} \u{62F}\u{631}\u{633}\u{62A} \u{627}\u{648}\u{631} \u{645}\u{6A9}\u{645}\u{644} \u{6C1}\u{648}\u{6BA}\u{6D4}';
+  static const reviewGuidelineNoMisuse =
+      '\u{62C}\u{639}\u{644}\u{6CC} \u{62F}\u{633}\u{62A}\u{627}\u{648}\u{6CC}\u{632} \u{6CC}\u{627} \u{6A9}\u{633}\u{6CC} \u{62F}\u{648}\u{633}\u{631}\u{6D2} \u{6A9}\u{6CC} \u{627}\u{6CC} \u{645}\u{6CC}\u{644} \u{627}\u{633}\u{62A}\u{639}\u{645}\u{627}\u{644} \u{646}\u{6C1} \u{6A9}\u{631}\u{6CC}\u{6BA}\u{6D4}';
+  static const reviewGuidelineApproval =
+      '\u{645}\u{646}\u{638}\u{648}\u{631}\u{6CC} \u{633}\u{6D2} \u{67E}\u{6C1}\u{644}\u{6D2} \u{627}\u{6A9}\u{627}\u{624}\u{646}\u{679} \u{62A}\u{6A9} \u{631}\u{633}\u{627}\u{626}\u{6CC} \u{646}\u{6C1}\u{6CC}\u{6BA} \u{645}\u{644}\u{6D2} \u{6AF}\u{6CC}\u{6D4}';
+  static const reviewGuidelineThreeDays =
+      '\u{622}\u{67E} \u{6A9}\u{6D2} \u{627}\u{6A9}\u{627}\u{624}\u{646}\u{679} \u{6A9}\u{627} \u{62C}\u{627}\u{626}\u{632}\u{6C1} \u{62A}\u{6CC}\u{646} \u{62F}\u{646}\u{648}\u{6BA} \u{6A9}\u{6D2} \u{627}\u{646}\u{62F}\u{631} \u{645}\u{6A9}\u{645}\u{644} \u{6A9}\u{6CC}\u{627} \u{62C}\u{627}\u{626}\u{6D2} \u{6AF}\u{627}\u{6D4}';
+  static const accountUnderReviewTitle =
+      '\u{62F}\u{631}\u{62E}\u{648}\u{627}\u{633}\u{62A} \u{632}\u{6CC}\u{631}\u{650} \u{62C}\u{627}\u{626}\u{632}\u{6C1}';
+  static const accountUnderReviewDescription =
+      '\u{622}\u{67E} \u{6A9}\u{6CC} \u{631}\u{62C}\u{633}\u{679}\u{631}\u{6CC}\u{634}\u{646} \u{6C1}\u{645}\u{627}\u{631}\u{6CC} \u{627}\u{6CC}\u{686}\u{645}\u{646} \u{679}\u{6CC}\u{645} \u{6A9}\u{6D2} \u{632}\u{6CC}\u{631}\u{650} \u{62C}\u{627}\u{626}\u{632}\u{6C1} \u{6C1}\u{6D2}\u{6D4} \u{62A}\u{635}\u{62F}\u{6CC}\u{642} \u{6CC}\u{627} \u{62A}\u{628}\u{62F}\u{6CC}\u{644}\u{6CC} \u{6A9}\u{6CC} \u{636}\u{631}\u{648}\u{631}\u{62A} \u{67E}\u{631} \u{627}\u{633}\u{637}\u{62D}\u{627}\u{631} \u{627}\u{648}\u{631} \u{627}\u{6CC} \u{645}\u{6CC}\u{644} \u{645}\u{6CC}\u{644} \u{6C1}\u{648} \u{6AF}\u{6CC}\u{6D4} \u{622}\u{67E} \u{6A9}\u{6D2} \u{627}\u{6A9}\u{627}\u{624}\u{646}\u{679} \u{6A9}\u{627} \u{62C}\u{627}\u{626}\u{632}\u{6C1} \u{62A}\u{6CC}\u{646} \u{62F}\u{646}\u{648}\u{6BA} \u{6A9}\u{6D2} \u{627}\u{646}\u{62F}\u{631} \u{645}\u{6A9}\u{645}\u{644} \u{6A9}\u{6CC}\u{627} \u{62C}\u{627}\u{626}\u{6D2} \u{6AF}\u{627}\u{6D4}';
+  static const backToHome =
+      '\u{06C1}\u{0648}\u{0645} \u{067E}\u{0631} \u{0648}\u{0627}\u{067E}\u{0633}';
+  static const badgeUnderReview =
+      '\u{0632}\u{06CC}\u{0631}\u{0650} \u{062C}\u{0627}\u{0626}\u{0632}\u{06C1}';
+  static const reviewTermsAccepted =
+      '\u{645}\u{6CC}\u{6BA} \u{62A}\u{635}\u{62F}\u{6CC}\u{642} \u{6A9}\u{631}\u{62A}\u{627}/\u{6A9}\u{631}\u{62A}\u{6CC} \u{6C1}\u{648}\u{6BA} \u{6A9}\u{6C1} \u{62A}\u{645}\u{627}\u{645} \u{645}\u{639}\u{644}\u{648}\u{645}\u{627}\u{62A} \u{62F}\u{631}\u{633}\u{62A} \u{6C1}\u{6CC}\u{6BA}\u{6D4}';
+  static const submitFailed =
+      '\u{62F}\u{631}\u{62E}\u{648}\u{627}\u{633}\u{62A} \u{62C}\u{645}\u{639} \u{646}\u{6C1}\u{6CC}\u{6BA} \u{6C1}\u{648} \u{633}\u{6A9}\u{6CC}\u{6D4} \u{62F}\u{648}\u{628}\u{627}\u{631}\u{6C1} \u{6A9}\u{648}\u{634}\u{634} \u{6A9}\u{631}\u{6CC}\u{6BA}\u{6D4}';
+}
+
+void showAuthRegistrationNotice(BuildContext context, String message) {
+  AppToast.show(context, message, type: ToastType.primary);
+}
+
+String teacherRegistrationFailureMessage(Object? error) =>
+    _registrationFailureMessage(error, teacher: true);
+
+String registrationFailureMessage(Object? error) =>
+    _registrationFailureMessage(error, teacher: false);
+
+String _registrationFailureMessage(Object? error, {required bool teacher}) {
+  return '';
+}

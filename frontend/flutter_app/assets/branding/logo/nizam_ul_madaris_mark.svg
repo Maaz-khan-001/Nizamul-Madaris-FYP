@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1254 1254"
+     role="img"
+     aria-label="Nizam ul Madaris logo mark"
+     shape-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="brandGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E7C66"/>
+      <stop offset="55%" stop-color="#0B6A58"/>
+      <stop offset="100%" stop-color="#075345"/>
+    </linearGradient>
+    <linearGradient id="brandGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A017"/>
+      <stop offset="48%" stop-color="#F2C14E"/>
+      <stop offset="100%" stop-color="#B77F0D"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#brandGreen)">
+    <path d="M 420 229 L 456 232 L 495 245 L 854 455 L 855 285 L 851 261 L 843 243 L 822 219 L 677 127 L 653 117 L 636 114 L 614 114 L 592 119 L 572 128 Z"/><path d="M 398 742 L 398 906 L 409 940 L 424 960 L 436 970 L 574 1057 L 600 1068 L 617 1071 L 641 1070 L 659 1065 L 679 1055 L 815 969 L 785 965 L 748 949 Z"/><path d="M 368 469 L 227 554 L 209 570 L 198 585 L 189 604 L 185 622 L 185 772 L 191 795 L 198 809 L 224 839 L 377 934 L 369 901 Z"/><path d="M 1066 611 L 1057 623 L 1035 642 L 914 715 L 769 793 L 655 861 L 776 932 L 804 941 L 834 943 L 856 939 L 871 933 L 1015 846 L 1030 835 L 1046 818 L 1059 795 L 1064 779 Z"/><path d="M 875 258 L 883 288 L 881 702 L 1033 609 L 1052 588 L 1060 573 L 1066 547 L 1065 417 L 1061 398 L 1054 382 L 1044 367 L 1027 350 Z"/><path d="M 564 318 L 475 267 L 435 257 L 399 256 L 373 261 L 361 266 L 238 338 L 219 352 L 206 366 L 192 390 L 185 418 L 185 559 L 208 533 Z"/>
+  </g>
+  <path d="M 606 348 L 583 366 L 577 378 L 575 397 L 581 414 L 592 426 L 618 436 L 618 452 L 607 460 L 604 468 L 607 478 L 618 485 L 618 492 L 598 508 L 505 563 L 460 606 L 442 650 L 441 733 L 541 794 L 541 713 L 545 698 L 565 672 L 622 629 L 672 669 L 696 701 L 700 801 L 799 740 L 798 647 L 784 611 L 757 580 L 715 549 L 643 507 L 626 492 L 626 485 L 637 478 L 640 468 L 637 460 L 626 452 L 625 437 L 654 425 L 670 401 L 658 411 L 640 417 L 625 416 L 607 406 L 595 385 L 596 367 Z" fill="url(#brandGold)" fill-rule="evenodd"/>
+</svg>
