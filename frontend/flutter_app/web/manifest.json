@@ -1,11 +1,11 @@
 {
-    "name": "flutter_app",
-    "short_name": "flutter_app",
+    "name": "Nizam ul Madaris",
+    "short_name": "Nizam ul Madaris",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#ffffff",
     "theme_color": "#004730",
-    "description": "A new Flutter project.",
+    "description": "Nizam ul Madaris",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

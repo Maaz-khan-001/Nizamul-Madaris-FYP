@@ -1,0 +1,8 @@
+.env
+.env.*
+firebase/serviceAccountKey.json
+__pycache__/
+*.pyc
+media/
+staticfiles/
+*.log

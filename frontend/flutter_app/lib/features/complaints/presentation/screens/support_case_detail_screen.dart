@@ -299,7 +299,7 @@ class _ThreadMessage extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  isSubmitter ? 'You' : 'Nizamul Madaris Support',
+                  isSubmitter ? 'You' : 'Nizam ul Madaris Support',
                   style: AppTypography.h6,
                 ),
                 Text(

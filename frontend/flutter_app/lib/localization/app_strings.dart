@@ -43,8 +43,8 @@ abstract class AppStrings {
   );
 
   static const staffAlreadyOnPlatform = (
-    en: 'Is this person already on Madaris Connect?',
-    ur: 'کیا یہ شخص پہلے سے مدارس کنیکٹ پر موجود ہے؟',
+    en: 'Is this person already on Nizam ul Madaris?',
+    ur: 'کیا یہ شخص پہلے سے نظام المدارس پر موجود ہے؟',
   );
   static const staffSearchHint = (
     en: 'Search by name, phone, email or public ID',
@@ -510,7 +510,7 @@ class EnglishAppStrings extends AppStrings {
   const EnglishAppStrings();
 
   @override
-  String get appName => 'Nizamul Madaris';
+  String get appName => 'Nizam ul Madaris';
   @override
   String get loginTitle => 'Welcome back';
   @override
@@ -584,7 +584,7 @@ class UrduAppStrings extends AppStrings {
   const UrduAppStrings();
 
   @override
-  String get appName => 'مدارس کنیکٹ';
+  String get appName => 'نظام المدارس';
   @override
   String get loginTitle => 'خوش آمدید';
   @override

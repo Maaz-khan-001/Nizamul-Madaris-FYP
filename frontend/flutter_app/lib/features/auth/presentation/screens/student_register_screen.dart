@@ -174,7 +174,7 @@ class _StudentRegisterScreenState extends ConsumerState<StudentRegisterScreen> {
                 _updateCanSubmit();
               },
               title: const Text(
-                'I agree to the Nizamul Madaris Terms & Conditions.',
+                'I agree to the Nizam ul Madaris Terms & Conditions.',
               ),
               controlAffinity: ListTileControlAffinity.leading,
               contentPadding: EdgeInsets.zero,

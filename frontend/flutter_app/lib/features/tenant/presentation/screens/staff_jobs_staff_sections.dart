@@ -78,7 +78,7 @@ class _AccountConnectionSection extends ConsumerWidget {
           const SizedBox(height: AppSpacing.s3),
           if (!linked && !staff.pendingLinkRequest)
             AppSecondaryButton(
-              label: 'Find on Madaris Connect',
+              label: 'Find on Nizam ul Madaris',
               isSmall: true,
               icon: const Icon(Icons.search_rounded, size: 18),
               onPressed: () async {

@@ -25,6 +25,6 @@ EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"
 LOGGING["loggers"]["django.db.backends"]["level"] = "DEBUG"
 
 if not FIELD_ENCRYPTION_KEY:
-    FIELD_ENCRYPTION_KEY = "ItiTW3v_bDgZCViE2FPLMRgRtB12mTBFwHOVoTkEXbE="
+    FIELD_ENCRYPTION_KEY = "2IX1LY09Noq6YYAEcLvKVJL5SxIfGNuL_tIIa54SoVc="
 if not CNIC_HMAC_KEY:
-    CNIC_HMAC_KEY = "dev-hmac-key-replace-in-production-32ch"
+    CNIC_HMAC_KEY = "dev-07406691cd9d4b327be8857c4cd7fc4a"

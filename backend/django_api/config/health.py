@@ -14,7 +14,7 @@ logger = logging.getLogger(__name__)
 @api_view(["GET"])
 @permission_classes([AllowAny])
 def liveness_check(request):
-    return success_response(data={"status": "ok", "service": "madaris-connect"})
+    return success_response(data={"status": "ok", "service": "nizam-ul-madaris"})
 
 
 @api_view(["GET"])

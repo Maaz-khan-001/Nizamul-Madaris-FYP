@@ -9,7 +9,7 @@ import 'api_response.dart';
 
 Map<String, String> clientBaseHeaders() => {
   'Content-Type': 'application/json',
-  if (!kIsWeb) 'User-Agent': 'MadarisConnect (${defaultTargetPlatform.name})',
+  if (!kIsWeb) 'User-Agent': 'NizamUlMadaris (${defaultTargetPlatform.name})',
 };
 
 class ApiClient {

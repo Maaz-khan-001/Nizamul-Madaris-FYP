@@ -217,7 +217,7 @@ class _AdminSidebar extends StatelessWidget {
                         const SizedBox(width: AppSpacing.s3),
                         Flexible(
                           child: Text(
-                            'Nizamul Madaris',
+                            'Nizam ul Madaris',
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: AppTypography.h6.copyWith(

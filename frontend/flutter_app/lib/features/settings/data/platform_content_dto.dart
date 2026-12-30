@@ -34,8 +34,8 @@ class PlatformAboutDto {
   factory PlatformAboutDto.fromJson(Map<String, dynamic> json) {
     final purpose = json['purpose'] as Map<String, dynamic>? ?? {};
     return PlatformAboutDto(
-      appName: json['app_name'] as String? ?? 'Nizamul Madaris',
-      appNameUr: json['app_name_ur'] as String? ?? 'مدارس کنیکٹ',
+      appName: json['app_name'] as String? ?? 'Nizam ul Madaris',
+      appNameUr: json['app_name_ur'] as String? ?? 'نظام المدارس',
       tagline: json['tagline'] as String? ?? '',
       taglineUr: json['tagline_ur'] as String? ?? '',
       version: json['version'] as String? ?? '0.1.0',

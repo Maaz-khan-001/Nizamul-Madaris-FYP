@@ -8,8 +8,8 @@ class AppSecureStorage {
         aOptions: AndroidOptions(),
         iOptions: IOSOptions(accessibility: KeychainAccessibility.first_unlock),
         webOptions: WebOptions(
-          dbName: 'MadarisConnectSecureStorage',
-          publicKey: 'MadarisConnectSecureStorage',
+          dbName: 'NizamUlMadarisSecureStorage',
+          publicKey: 'NizamUlMadarisSecureStorage',
         ),
       );
 

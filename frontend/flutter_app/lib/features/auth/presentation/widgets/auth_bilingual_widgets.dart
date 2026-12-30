@@ -96,7 +96,7 @@ class AuthBrandingHeader extends StatelessWidget {
         children: [
           const NizamMark(size: 80),
           const SizedBox(height: AppSpacing.s3),
-          Text('Nizamul Madaris', style: AppTypography.h4),
+          Text('Nizam ul Madaris', style: AppTypography.h4),
           if (englishSubtitle != null) ...[
             const SizedBox(height: AppSpacing.s2),
             Text(

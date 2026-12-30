@@ -556,7 +556,7 @@ class _HelpFaqScreenState extends ConsumerState<HelpFaqScreen> {
                               ),
                               const SizedBox(height: AppSpacing.s2),
                               Text(
-                                'Contact Nizamul Madaris Support',
+                                'Contact Nizam ul Madaris Support',
                                 style: AppTypography.bodySmall.copyWith(
                                   fontWeight: FontWeight.w600,
                                   color: AppColors.textPrimary,

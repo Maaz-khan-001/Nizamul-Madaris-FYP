@@ -1,0 +1,82 @@
+name: nizamulmadaris
+
+x-backend: &backend
+  image: nizamulmadaris-backend:local
+  build:
+    context: ./backend/django_api
+    dockerfile: ../../docker/django/Dockerfile
+  env_file:
+    - .env
+  environment:
+    CLAMAV_HOST: clamav
+    CLAMAV_PORT: "3310"
+  volumes:
+    - ./backend/django_api:/app
+  depends_on:
+    db:
+      condition: service_healthy
+    redis:
+      condition: service_healthy
+    clamav:
+      condition: service_healthy
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: nizamulmadaris-db
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?Set POSTGRES_DB in .env}
+      POSTGRES_USER: ${POSTGRES_USER:?Set POSTGRES_USER in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      DB_OWNER_PASSWORD: ${DB_OWNER_PASSWORD:?Set DB_OWNER_PASSWORD in .env}
+      DB_APP_PASSWORD: ${DB_APP_PASSWORD:?Set DB_APP_PASSWORD in .env}
+      DB_PLATFORM_PASSWORD: ${DB_PLATFORM_PASSWORD:?Set DB_PLATFORM_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/postgres/init-roles.sh:/docker-entrypoint-initdb.d/10-init-roles.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    container_name: nizamulmadaris-redis
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 20
+
+  clamav:
+    image: clamav/clamav:1.4.3
+    container_name: nizamulmadaris-clamav
+    volumes:
+      - clamav_data:/var/lib/clamav
+    healthcheck:
+      test: ["CMD", "clamdcheck.sh"]
+      interval: 30s
+      timeout: 10s
+      retries: 10
+      start_period: 360s
+
+  backend:
+    <<: *backend
+    container_name: nizamulmadaris-backend
+    command: python manage.py runserver 0.0.0.0:8000
+    ports:
+      - "${API_PORT:-8000}:8000"
+
+  celery-worker:
+    <<: *backend
+    container_name: nizamulmadaris-celery-worker
+    command: celery -A config.celery worker --loglevel=info
+
+  celery-beat:
+    <<: *backend
+    container_name: nizamulmadaris-celery-beat
+    command: celery -A config.celery beat --loglevel=info
+
+volumes:
+  pgdata:
+  clamav_data:

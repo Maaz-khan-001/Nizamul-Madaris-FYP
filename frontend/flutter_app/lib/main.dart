@@ -17,7 +17,7 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await _initFirebaseIfSupported();
   await EnvConfig.loadOverride();
-  const app = ProviderScope(child: MadarisConnectApp());
+  const app = ProviderScope(child: NizamUlMadarisApp());
   runApp(_devicePreviewOn ? DevicePreview(builder: (context) => app) : app);
 }
 
@@ -30,15 +30,15 @@ Future<void> _initFirebaseIfSupported() async {
   } on UnsupportedError {}
 }
 
-class MadarisConnectApp extends ConsumerWidget {
-  const MadarisConnectApp({super.key});
+class NizamUlMadarisApp extends ConsumerWidget {
+  const NizamUlMadarisApp({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final router = ref.watch(routerProvider);
 
     return MaterialApp.router(
-      title: 'Nizamul Madaris',
+      title: 'Nizam ul Madaris',
       debugShowCheckedModeBanner: false,
 
       locale: _devicePreviewOn ? DevicePreview.locale(context) : null,
